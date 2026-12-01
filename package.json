@@ -27,10 +27,14 @@
     "test": "node --test",
     "spec": "node --test spec.js"
   },
-  "author": "",
+  "author": "afedyk",
   "license": "ISC",
   "devDependencies": {
     "@types/node": "^26.5.1",
     "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fedyk/livechat-apps.git"
   }
 }
