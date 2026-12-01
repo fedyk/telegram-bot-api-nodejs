@@ -19,7 +19,8 @@ import {
   parseRetryAfterTime,
   prepareFormBody,
   prepareFormHeaders,
-  removeTokenFromUrl
+  removeTokenFromUrl,
+  isNotEnoughRightsError
 } from "./index.js"
 
 describe("TelegramError", function () {
@@ -93,6 +94,11 @@ describe(parseResponse.name, function () {
       })
       .finally(done)
   })
+})
+
+test(isNotEnoughRightsError.name, function () {
+  ok(isNotEnoughRightsError(new Error("Bad Request: not enough rights to send text messages to the chat")))
+  ok(isNotEnoughRightsError(new Error("Bad Request: not enough rights to send photos to the chat")))
 })
 
 describe(isTextMustBeNonEmptyError.name, function () {

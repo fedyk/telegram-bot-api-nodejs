@@ -112,7 +112,7 @@ export function isBotKickedFromGroupError(err: unknown): boolean {
 }
 
 export function isNotEnoughRightsError(err: unknown): boolean {
-  return err instanceof Error && err.message.includes("Bad Request: not enough rights to send text messages to the chat")
+  return err instanceof Error && err.message.includes("Bad Request: not enough rights to send")
 }
 
 export function isUpgradeToSupergroupChatError(err: unknown): boolean {
