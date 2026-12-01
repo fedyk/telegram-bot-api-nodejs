@@ -1,6 +1,6 @@
 {
   "name": "telegram-bot-api-nodejs",
-  "version": "10.5.2",
+  "version": "10.5.3",
   "description": "Telegram Bot API client for nodejs",
   "type": "module",
   "main": "index.js",
