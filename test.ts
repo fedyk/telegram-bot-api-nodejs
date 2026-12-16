@@ -10,6 +10,7 @@ import {
   isInvalidPhotoDimensionsError,
   isMessageNotModifiedError,
   isMessageToEditNotFoundError,
+  isMessageToReactNotFoundError,
   isTextMustBeNonEmptyError,
   isTooManyRequestsError,
   isWebpageMediaEmptyError,
@@ -116,6 +117,12 @@ describe(isTooManyRequestsError.name, function () {
 test(isMessageToEditNotFoundError.name, function () {
   equal(isMessageToEditNotFoundError(new Error("Test")), false)
   equal(isMessageToEditNotFoundError(new Error("Bad Request: message to edit not found")), true)
+})
+
+test(isMessageToReactNotFoundError.name, function () {
+  equal(isMessageToReactNotFoundError(new Error("Test")), false)
+  equal(isMessageToReactNotFoundError(new Error("Bad Request: message to edit not found")), false)
+  equal(isMessageToReactNotFoundError(new Error("Bad Request: message to react not found")), true)
 })
 
 test(isMessageNotModifiedError.name, function () {
